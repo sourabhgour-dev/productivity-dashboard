@@ -1,4 +1,5 @@
 @charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 /* ===== THEMES ===== */
 :root {
   --pri: #f8f4e1;
@@ -39,23 +40,12 @@
   --tri1: #fb7185;
   --tri2: #9f1239;
 }
-
-@font-face {
-  font-family: aeonik;
-  font-weight: 400;
-  src: url(./fonnts.com-Aeonik-Regular.ttf);
-}
-@font-face {
-  font-family: aeonik;
-  font-weight: 700;
-  src: url(./fonnts.com-Aeonik-Bold.ttf);
-}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   color: var(--pri);
-  font-family: aeonik;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 html,
