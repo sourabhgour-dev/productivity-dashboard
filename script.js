@@ -1,3 +1,5 @@
+const escapeHtml = (str) => String(str).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
 function openfeature() {
     let allelems = document.querySelectorAll(".elem")
     let fullelempage = document.querySelectorAll(".fullelem")
@@ -34,7 +36,7 @@ function todo() {
         currentTask.forEach(function (r, idx) {
 
             sum = sum + `<div class="task">
-                <h5>${r.task}<span class = ${r.imp}>IMP</span> </h5>
+                <h5>${escapeHtml(r.task)}<span class = ${r.imp}>IMP</span> </h5>
                 <button id = ${idx}>Mark as completed</button>
             </div>`
             allTask.innerHTML = sum
@@ -87,7 +89,7 @@ function planner() {
 
         wholeDaySum = wholeDaySum + `<div class="day-planner-time">
                 <p>${elem}</p>
-                <input id=${idx} type="text" placeholder="..." value = ${savee}>
+                <input id=${idx} type="text" placeholder="..." value="${escapeHtml(savee)}">
             </div>`
     })
 
@@ -171,7 +173,7 @@ function startTimer() {
             }
             updateTimer()
         }
-    }, 10)
+    }, 1000)
 }
 
 function pauseTimer() {
@@ -213,7 +215,7 @@ function dailyGoals() {
             div.className = `goal-item ${goal.completed ? "completed" : ""}`;
 
             div.innerHTML = `
-                <h4>${goal.text}</h4>
+                <h4>${escapeHtml(goal.text)}</h4>
                 <div class="goal-actions">
                     <button class="done">✓</button>
                     <button class="delete">✕</button>
@@ -303,7 +305,7 @@ function updateDateTime() {
         document.getElementById("condition").innerText = getWeatherText(weather.weathercode);
         document.getElementById("wind").innerText = "Wind: " + weather.windspeed + " km/h";
         document.getElementById("humidity").innerText =
-          "Humidity: " + data.hourly.relativehumidity_2m[0] + "%";
+          "Humidity: " + data.hourly.relativehumidity_2m[new Date().getHours()] + "%";
         document.getElementById("precip").innerText =
           "Precipitation: " + data.hourly.precipitation[0] + " mm";
       })
