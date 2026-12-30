@@ -1,0 +1,679 @@
+/* ===== THEMES ===== */
+
+:root {
+    --pri: #f8f4e1;
+    --sec: #381c0a;
+    --tri1: #feba17;
+    --tri2: #74512d;
+    --red: red;
+  }
+  
+  /* 🌙 DARK CHOCOLATE (default – tumhara current) */
+  .theme-dark {
+    --pri: #f8f4e1;
+    --sec: #381c0a;
+    --tri1: #feba17;
+    --tri2: #74512d;
+  }
+  
+  /* 🌊 OCEAN BLUE */
+  .theme-ocean {
+    --pri: #e0f2ff;
+    --sec: #0b1d2a;
+    --tri1: #38bdf8;
+    --tri2: #075985;
+  }
+  
+  /* 🌿 FOREST GREEN */
+  .theme-forest {
+    --pri: #eafbea;
+    --sec: #102a13;
+    --tri1: #22c55e;
+    --tri2: #14532d;
+  }
+  
+  /* 🌸 SOFT PINK */
+  .theme-pink {
+    --pri: #fff1f2;
+    --sec: #3b0a1e;
+    --tri1: #fb7185;
+    --tri2: #9f1239;
+  }
+  
+@font-face {
+    font-family: aeonik;
+    font-weight: 400;
+    src: url(./fonnts.com-Aeonik-Regular.ttf);
+}
+
+@font-face {
+    font-family: aeonik;
+    font-weight: 700;
+    src: url(./fonnts.com-Aeonik-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--pri);
+    font-family: aeonik;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    position: fixed;
+    .upper{
+        height: 60px;
+        width: 97%;
+        background-color: var(--tri2);
+        padding: 30px;
+        margin-top: 15px ;
+        margin-left: 20px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        h3{
+            font-size: 35px;
+            font-weight: 500;
+        }
+        button{
+            padding: 10px 20px;
+            background-color:var(--sec);
+            border: none;
+            border-radius: 10px;
+            transition: all ease 0.3s;
+        }
+        button:active{
+            scale: 0.96;
+        }
+    }
+
+    .allelems {
+        height: 100%;
+        width: 100%;
+        padding: 18px;
+        position: absolute;
+        overflow: auto;
+        header{
+            height: 320px;
+            width: 100%;
+            background-image: url(https://images.unsplash.com/photo-1754369214966-c803207a53b9?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+            background-size: cover;
+            background-position: center;
+            background-color: var(--tri2);
+            margin-bottom: 20px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 35px;
+            .header1{
+                h1{
+                    font-size: 85px;
+                    font-weight: 700;
+                }
+                h4{
+                    font-size: 65px;
+                    font-weight: 500;
+                }
+            }
+            .header2{
+                h2{
+                    font-size: 60px;
+                    font-weight: 700;
+                }
+                h4{
+                    font-size: 35px;
+                    font-weight: 500;
+                }
+                h3{
+                    font-size: 20px;
+                    font-weight: 500;
+                    opacity: 0.8;
+                }
+            }
+        }
+        .allfeatur{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 40px;
+            margin: 22px;
+        }
+
+        .elem {
+            background-color: var(--tri1);
+            border-radius: 10px;
+            font-size: 30px;
+            height: 300px;
+            width: 243px;
+            overflow: hidden;
+            position: relative;
+            transition: all linear 0.3s;
+            cursor: pointer;
+            box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+
+            h2 {
+                position: absolute;
+                bottom: 4%;
+                right: 5%;
+                font-weight: 400;
+                font-size: 26px;
+            }
+
+            img {
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+
+        }
+
+        .elem:active {
+            scale: 0.97;
+        }
+    }
+
+    .fullelem {
+        height: 100%;
+        width: 100%;
+        background-color: var(--sec);
+        padding: 40px;
+        display: none;
+        position: absolute;
+    }
+
+    .back {
+        position: absolute;
+        right: 5%;
+        background-color: var(--red);
+        border-radius: 10px;
+        padding: 15px 22px;
+        font-size: 21px;
+        border: none;
+        font-weight: 800;
+        cursor: pointer;
+    }
+
+    .back:active {
+        scale: 0.95;
+    }
+
+    .todo-list-fullpage {
+        h2 {
+            font-size: 65px;
+        }
+
+        .todo-container {
+            height: 85%;
+            width: 100%;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .addTask {
+                width: 33%;
+                background-color: var(--tri2);
+                border-radius: 20px;
+                height: 100%;
+
+                form {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    padding: 30px;
+
+                    .mark-imp {
+                        display: flex;
+                        align-items: center;
+                        justify-content: flex-start;
+                        // background-color: red;
+                        margin-bottom: 15px;
+                        width: 100%;
+                        padding: 10px 10px;
+                        gap: 30px;
+
+                        input {
+                            scale: 1.7;
+                        }
+
+                        label {
+                            font-size: 21px;
+                        }
+                    }
+
+                    input#task-input {
+                        padding: 5px 20px;
+                        width: 100%;
+                        font-size: 29px;
+                        background-color: var(--pri);
+                        color: var(--sec);
+                        border-radius: 5px;
+                        border: none;
+                        outline: none;
+                        margin-bottom: 15px;
+                        font-weight: 500;
+                    }
+
+                    textarea {
+                        padding: 10px 20px;
+                        width: 100%;
+                        font-size: 29px;
+                        background-color: var(--pri);
+                        color: var(--sec);
+                        border-radius: 5px;
+                        border: none;
+                        outline: none;
+                        margin-bottom: 15px;
+                    }
+
+                    button {
+                        padding: 10px 20px;
+                        width: 100%;
+                        font-size: 28px;
+                        background-color: var(--tri1);
+                        font-weight: 800;
+                        border-radius: 5px;
+                        border: none;
+                        outline: none;
+                        margin-bottom: 15px;
+                        transition: all linear 0.4s;
+                    }
+
+                }
+            }
+
+            .allTask {
+                width: 65%;
+                background-color: var(--tri2);
+                border-radius: 20px;
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 30px;
+                overflow: auto;
+
+                .task {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    width: 100%;
+                    background-color: var(--pri);
+                    padding: 20px 30px;
+                    border-radius: 10px;
+                    margin-bottom: 10px;
+
+                    h5 {
+                        color: var(--sec);
+                        font-size: 30px;
+                        display: flex;
+                        align-items: flex-start;
+                        gap: 5px;
+
+                        span {
+                            background-color: var(--red);
+                            color: var(--pri);
+                            padding: 4px 8px;
+                            border-radius: 50px;
+                            font-size: 11px;
+                        }
+                    }
+
+                    span.true {
+                        opacity: 1;
+                    }
+
+                    span.false {
+                        opacity: 0;
+                    }
+
+                    button {
+                        padding: 15px 30px;
+                        color: var(--pri);
+                        background-color: green;
+                        font-size: 18px;
+                        border-radius: 5px;
+                        border: none;
+                        font-weight: 700;
+                        transition: all linear 0.3s;
+                    }
+
+                    button:active {
+                        scale: 0.96;
+                    }
+                }
+            }
+        }
+    }
+
+    .daily-planner-fullpage {
+
+        //   display: block;
+        h2 {
+            font-size: 70px;
+        }
+
+        .day-planner {
+            background-color: var(--tri2);
+            height: 85%;
+            width: 100%;
+            margin-top: 30px;
+            border-radius: 20px;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            justify-content: space-between;
+            overflow: auto;
+
+            .day-planner-time {
+                // background-color: var(--red);
+                display: flex;
+                align-items: center;
+                position: relative;
+                margin-bottom: 15px;
+                width: 49%;
+
+                p {
+                    position: absolute;
+                    top: 12%;
+                    left: 0.7%;
+                    font-size: 18px;
+                    color: var(--tri1);
+                }
+
+                input {
+                    padding: 20px 45px;
+                    width: 100%;
+                    border: none;
+                    background-color: var(--sec);
+                    border-radius: 5px;
+                    font-size: 32px;
+                    padding-top: 25px;
+                    outline: none;
+                }
+            }
+        }
+    }
+
+    .Motivational-fullpage {
+
+        .Motivation-container {
+            height: 600px;
+            width: 70%;
+            position: absolute;
+            border-radius: 50px;
+            top: 60%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+            .motivational-wrapper {
+                z-index: 10;
+                position: absolute;
+                width: 100%;
+                background-color: var(--pri);
+                border-radius: 30px;
+                padding: 18px;
+                border: 5px solid var(--sec);
+
+                img {
+                    position: absolute;
+                    right: 5%;
+                    top: 5%;
+                    opacity: 0.5;
+                    height: 80px;
+                }
+
+                .motivation-1 {
+                    background-color: var(--tri2);
+                    padding: 15px;
+                    border-radius: 20px;
+                    width: fit-content;
+
+                    h2 {
+                        font-size: 30px;
+                        font-weight: 500;
+                    }
+                }
+
+                .motivation-2 {
+                    padding: 10px;
+                    margin-top: 10px;
+
+                    h1 {
+                        font-size: 35px;
+                        font-weight: 500;
+                        color: var(--sec);
+                    }
+                }
+
+                .motivation-3 {
+                    background-color: var(--tri2);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: fit-content;
+                    margin-top: 30px;
+                    border-radius: 10px;
+                    margin-left: auto;
+
+
+                    h2 {
+                        padding: 10px;
+                        font-size: 30px;
+                        font-weight: 500;
+
+
+
+                    }
+                }
+
+            }
+        }
+
+        .Motivation-container::after {
+            content: "";
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            top: 0%;
+            background-color: var(--tri1);
+            border-radius: 50px;
+            scale: 1.15;
+            z-index: 8;
+            filter: blur(100px);
+        }
+    }
+
+    .pomodoro-fullpage {
+        // display: block;
+        background-image: url("https://images.unsplash.com/photo-1509023464722-18d996393ca8?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+
+        h2 {
+            font-size: 70px;
+        }
+
+        .session {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: var(--tri1);
+            padding: 15px 30px;
+            font-size: 25px;
+            border-radius: 10px;
+        }
+
+        .pomo-timer {
+            position: absolute;
+            top: 45%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+
+            h1 {
+                font-size: 150px;
+            }
+
+            button {
+                background-color: var(--tri2);
+                padding: 12px 35px;
+                font-size: 30px;
+                margin: 10px;
+                border-radius: 5px;
+                border: none;
+                box-shadow: 5px 5px 0px black;
+                transition: all linear 0.3s;
+            }
+
+            button:active {
+                box-shadow: 0px 0px 0px black;
+                scale: 0.97;
+            }
+        }
+    }
+    .daily-goals-fullpage {
+        background-color: var(--sec);
+    
+        .goal-title {
+            font-size: 70px;
+            margin-bottom: 30px;
+        }
+    
+        .goals-wrapper {
+            width: 60%;
+            margin: auto;
+            background-color: var(--tri2);
+            padding: 30px;
+            border-radius: 20px;
+            animation: fadeUp 0.6s ease;
+        }
+    
+        .goal-form {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 25px;
+    
+            input {
+                flex: 1;
+                padding: 15px 20px;
+                font-size: 22px;
+                border-radius: 10px;
+                border: none;
+                outline: none;
+                color: var(--sec);
+            }
+    
+            button {
+                padding: 15px 25px;
+                font-size: 22px;
+                background-color: var(--tri1);
+                border: none;
+                border-radius: 10px;
+                font-weight: 700;
+                cursor: pointer;
+                transition: all 0.3s ease;
+    
+                &:active {
+                    scale: 0.95;
+                }
+            }
+        }
+    
+        .goals-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-height: 350px;
+            overflow-y: auto;
+        }
+    
+        .goal-item {
+            background-color: var(--pri);
+            padding: 18px 22px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            animation: slideIn 0.4s ease;
+    
+            h4 {
+                color: var(--sec);
+                font-size: 22px;
+            }
+    
+            .goal-actions {
+                display: flex;
+                gap: 10px;
+    
+                button {
+                    border: none;
+                    padding: 8px 14px;
+                    font-size: 16px;
+                    border-radius: 6px;
+                    cursor: pointer;
+                }
+    
+                .done {
+                    background-color: green;
+                    color: white;
+                }
+    
+                .delete {
+                    background-color: red;
+                    color: white;
+                }
+            }
+    
+            &.completed {
+                opacity: 0.6;
+                text-decoration: line-through;
+            }
+        }
+    }
+    
+
+    @keyframes slideIn {
+        from {
+            transform: translateY(20px);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+    
+    @keyframes fadeUp {
+        from {
+            transform: translateY(40px);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+    
+
+}
+
+#main .todo-list-fullpage .todo-container .addTask form button:active {
+    scale: 0.96;
+}
